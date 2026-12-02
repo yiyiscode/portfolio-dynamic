@@ -134,7 +134,7 @@ window.SITE = {
       k: "edu", start: "2023-09", end: "2025-06",
       badge: { zh: "學歷", en: "Education" },
       org: { zh: "國立臺灣科技大學", en: "National Taiwan University of Science and Technology" },
-      role: { zh: "資訊管理系碩士", en: "M.S. in Management Information Systems" },
+      role: { zh: "資訊管理系碩士", en: "M.S., Department of Information Management" },
       bullets: [
         { zh: "GPA 4.12/4.3；榮獲碩班優秀獎學金（入學）。", en: "GPA 4.12/4.3; awarded Graduate Excellence Admission Scholarship." },
         { zh: "論文：基於深度學習架構的兩階段羽球擊球動作分類模型（電腦圖學與多媒體實驗室，楊傳凱教授指導）。", en: "Thesis: A Two-Stage Deep Learning Model for Badminton Stroke Classification (Computer Graphics & Multimedia Lab, advised by Prof. Chuan-Kai Yang)." },
